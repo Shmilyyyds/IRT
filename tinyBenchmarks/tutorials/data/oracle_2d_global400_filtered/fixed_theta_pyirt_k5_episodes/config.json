@@ -1,0 +1,32 @@
+{
+  "oracle_dir": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered",
+  "responses": "D:\\projects\\codex_project\\IRT\\data\\global_selected_400_data_wide_filtered.csv",
+  "n_oracle_models": 300,
+  "n_train_items": 15446,
+  "models_per_episode": 5,
+  "n_episodes_requested": 1000,
+  "total_possible_combinations": 19582837560,
+  "seed": 2026,
+  "steps": 500,
+  "lr": 0.03,
+  "prior_strength": 0.1,
+  "grad_clip": 10.0,
+  "device": "cuda",
+  "disc_prior_mean": [
+    1.6902539730072021,
+    0.6014679670333862
+  ],
+  "disc_prior_std": [
+    1.8796519041061401,
+    0.6590149998664856
+  ],
+  "diff_prior_mean": [
+    -0.05605117976665497,
+    -0.15587322413921356
+  ],
+  "diff_prior_std": [
+    2.597261667251587,
+    1.5803734064102173
+  ],
+  "parameterization": "py-irt multidim_2pl: sum(disc * (theta - diff))"
+}

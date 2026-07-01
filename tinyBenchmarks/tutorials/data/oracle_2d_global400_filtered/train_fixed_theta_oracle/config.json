@@ -1,0 +1,19 @@
+{
+  "oracle_dir": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered",
+  "responses": "D:\\projects\\codex_project\\IRT\\data\\global_selected_400_data_wide_filtered.csv",
+  "out_dir": null,
+  "steps": 500,
+  "lr": 0.03,
+  "prior_strength": 0.1,
+  "grad_clip": 10.0,
+  "device": "cuda",
+  "log_every": 100,
+  "force": false,
+  "output": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered\\train_fixed_theta_oracle\\train_fixed_theta_oracle.npz",
+  "n_models": 300,
+  "n_items": 15446,
+  "theta_dim": 2,
+  "bce": 0.3292146623134613,
+  "parameterization": "py-irt multidim_2pl: sum(disc * (theta - diff))",
+  "label_role": "300-model fixed-theta training Oracle"
+}

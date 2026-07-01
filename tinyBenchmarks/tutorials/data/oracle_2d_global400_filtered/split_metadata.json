@@ -1,0 +1,61 @@
+{
+  "dataset": "global_selected_400_filtered",
+  "response_matrix": "..\\..\\data\\global_selected_400_data_wide_filtered.csv",
+  "items_metadata": "..\\..\\data\\global_items.csv",
+  "scores": "..\\..\\data\\global_selected_400_scores.csv",
+  "split_seed": 42,
+  "train_ratio": 0.8,
+  "split_sha256": "8ca19f56d0b6d8d17b3ab36838d4bbf80e2d481476e50f7bba73400734711366",
+  "model_split": "accuracy-sorted blocks of 4; one random final-test model per block",
+  "n_all_models": 400,
+  "n_final_test_models": 100,
+  "n_oracle_train_models": 300,
+  "oracle_accuracy_min": 0.19411642842345142,
+  "oracle_accuracy_max": 0.8489745183343692,
+  "oracle_accuracy_mean": 0.6398575719908847,
+  "test_accuracy_min": 0.18489745183343692,
+  "test_accuracy_max": 0.8263414128858504,
+  "test_accuracy_mean": 0.639355189558732,
+  "n_all_items": 19308,
+  "n_oracle_train_items": 15446,
+  "n_heldout_items": 3862,
+  "scenario_split_counts": {
+    "arc": {
+      "total": 698,
+      "train": 558,
+      "heldout": 140
+    },
+    "gsm8k": {
+      "total": 1244,
+      "train": 995,
+      "heldout": 249
+    },
+    "hellaswag": {
+      "total": 4168,
+      "train": 3334,
+      "heldout": 834
+    },
+    "mmlu": {
+      "total": 11944,
+      "train": 9555,
+      "heldout": 2389
+    },
+    "truthfulqa": {
+      "total": 447,
+      "train": 358,
+      "heldout": 89
+    },
+    "winogrande": {
+      "total": 807,
+      "train": 646,
+      "heldout": 161
+    }
+  },
+  "response_values": "already binary 0/1; no thresholding applied",
+  "irt_dim": 2,
+  "irt_lr": 0.1,
+  "irt_retry_lrs": [
+    0.03
+  ],
+  "irt_epochs": 2000
+}

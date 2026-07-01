@@ -1,0 +1,16 @@
+{
+  "oracle_dir": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered",
+  "responses": "D:\\projects\\codex_project\\IRT\\data\\global_selected_400_data_wide_filtered.csv",
+  "out_dir": null,
+  "n_episodes": 100,
+  "models_per_episode": 5,
+  "seed": 3030,
+  "steps": 500,
+  "lr": 0.03,
+  "prior_strength": 0.1,
+  "grad_clip": 10.0,
+  "device": "cuda",
+  "log_every": 100,
+  "force": false,
+  "total_possible_combinations": 19582837560
+}

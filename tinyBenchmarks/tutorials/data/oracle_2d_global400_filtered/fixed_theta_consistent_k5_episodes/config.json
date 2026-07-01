@@ -1,0 +1,8 @@
+{
+  "source_dir": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered\\fixed_theta_pyirt_k5_episodes",
+  "fixed_theta_oracle": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered\\train_fixed_theta_oracle\\train_fixed_theta_oracle.npz",
+  "out_dir": "D:\\projects\\codex_project\\IRT\\tinyBenchmarks\\tutorials\\data\\oracle_2d_global400_filtered\\fixed_theta_consistent_k5_episodes",
+  "n_episodes": 1000,
+  "label_definition": "300-model fixed-theta Oracle minus 5-model fixed-theta episode",
+  "episode_parameters_reused": true
+}

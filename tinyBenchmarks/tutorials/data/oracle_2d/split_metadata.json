@@ -1,0 +1,54 @@
+{
+  "split_seed": 42,
+  "train_ratio": 0.8,
+  "split_sha256": "94573aa1d8ac1fba4b8210df50c3970a2798ba2447525d9b101aa261d8267070",
+  "n_all_models": 395,
+  "n_final_test_models": 100,
+  "n_oracle_train_models": 295,
+  "n_all_items": 28659,
+  "n_oracle_train_items": 22929,
+  "n_heldout_items": 5730,
+  "scenario_split_counts": {
+    "harness_truthfulqa_mc_0": {
+      "total": 817,
+      "train": 654,
+      "heldout": 163
+    },
+    "gsm8k": {
+      "total": 1319,
+      "train": 1055,
+      "heldout": 264
+    },
+    "winogrande": {
+      "total": 1267,
+      "train": 1014,
+      "heldout": 253
+    },
+    "arc": {
+      "total": 1172,
+      "train": 938,
+      "heldout": 234
+    },
+    "hellaswag": {
+      "total": 10042,
+      "train": 8034,
+      "heldout": 2008
+    },
+    "mmlu": {
+      "total": 14042,
+      "train": 11234,
+      "heldout": 2808
+    }
+  },
+  "thresholds": {
+    "harness_truthfulqa_mc_0": 0.4851515151515151,
+    "gsm8k": 0.01,
+    "winogrande": 0.01,
+    "arc": 0.01,
+    "hellaswag": 0.01,
+    "mmlu": 0.01
+  },
+  "irt_dim": 2,
+  "irt_lr": 0.1,
+  "irt_epochs": 2000
+}
